@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Screen spacing -->
+    <dimen name="ia_spacing_xs">4dp</dimen>
+    <dimen name="ia_spacing_sm">8dp</dimen>
+    <dimen name="ia_spacing_md">16dp</dimen>
+    <dimen name="ia_spacing_lg">24dp</dimen>
+    <dimen name="ia_spacing_xl">32dp</dimen>
+
+    <!-- Corner radius -->
+    <dimen name="ia_radius_sm">8dp</dimen>
+    <dimen name="ia_radius_md">12dp</dimen>
+    <dimen name="ia_radius_lg">16dp</dimen>
+    <dimen name="ia_radius_xl">20dp</dimen>
+
+    <!-- Text sizes -->
+    <dimen name="ia_text_small">12sp</dimen>
+    <dimen name="ia_text_body">14sp</dimen>
+    <dimen name="ia_text_medium">16sp</dimen>
+    <dimen name="ia_text_large">20sp</dimen>
+    <dimen name="ia_text_title">24sp</dimen>
+    <dimen name="ia_text_heading">28sp</dimen>
+
+    <!-- Common component heights -->
+    <dimen name="ia_button_height">52dp</dimen>
+    <dimen name="ia_input_height">52dp</dimen>
+
+</resources>

@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F4F7FB">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Create Your Interview Profile"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#172033"
+            android:gravity="center"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tell InterviewAce about yourself so we can personalize your practice."
+            android:textSize="15sp"
+            android:textColor="#687386"
+            android:gravity="center"
+            android:layout_marginBottom="24dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Personal Information"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#172033"
+            android:layout_marginBottom="12dp" />
+
+        <EditText
+            android:id="@+id/etName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Full Name"
+            android:inputType="textPersonName"
+            android:padding="14dp"
+            android:layout_marginBottom="12dp" />
+
+        <EditText
+            android:id="@+id/etCollege"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="College / Institute"
+            android:inputType="text"
+            android:padding="14dp"
+            android:layout_marginBottom="20dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Your Stream"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            android:textColor="#172033"
+            android:layout_marginBottom="8dp" />
+
+        <Spinner
+            android:id="@+id/spinnerStream"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginBottom="20dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Areas You Want To Practice"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            android:textColor="#172033"
+            android:layout_marginBottom="8dp" />
+
+        <CheckBox
+            android:id="@+id/cbJava"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Java" />
+
+        <CheckBox
+            android:id="@+id/cbPython"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Python" />
+
+        <CheckBox
+            android:id="@+id/cbDBMS"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="DBMS" />
+
+        <CheckBox
+            android:id="@+id/cbSQL"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="SQL" />
+
+        <CheckBox
+            android:id="@+id/cbDSA"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Data Structures and Algorithms" />
+
+        <CheckBox
+            android:id="@+id/cbWeb"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Web Development" />
+
+        <CheckBox
+            android:id="@+id/cbNetworking"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Computer Networking"
+            android:layout_marginBottom="20dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Experience Level"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            android:textColor="#172033"
+            android:layout_marginBottom="8dp" />
+
+        <Spinner
+            android:id="@+id/spinnerExperience"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginBottom="20dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Preferred Difficulty"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            android:textColor="#172033"
+            android:layout_marginBottom="8dp" />
+
+        <Spinner
+            android:id="@+id/spinnerDifficulty"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginBottom="28dp" />
+
+        <Button
+            android:id="@+id/btnSaveProfile"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="SAVE PROFILE AND CONTINUE"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#3F51B5" />
+
+    </LinearLayout>
+
+</ScrollView>

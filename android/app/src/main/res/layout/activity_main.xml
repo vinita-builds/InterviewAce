@@ -1,0 +1,825 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="@color/ia_background">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- ================= LOGIN ================= -->
+
+        <LinearLayout
+            android:id="@+id/sectionLogin"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_horizontal">
+
+            <ImageView
+                android:layout_width="110dp"
+                android:layout_height="110dp"
+                android:src="@drawable/interviewace_logo"
+                android:contentDescription="InterviewAce Logo"
+                android:scaleType="centerInside"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="12dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Welcome to InterviewAce"
+                android:textSize="26sp"
+                android:textStyle="bold"
+                android:textColor="@color/ia_text_primary"
+                android:gravity="center"
+                android:layout_marginBottom="6dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="AI-Based Virtual Interview Practice"
+                android:textSize="15sp"
+                android:textColor="@color/ia_text_secondary"
+                android:gravity="center"
+                android:layout_marginBottom="24dp" />
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="150dp"
+                android:src="@drawable/login_illustration"
+                android:contentDescription="Interview illustration"
+                android:scaleType="centerInside"
+                android:layout_marginBottom="20dp" />
+
+            <EditText
+                android:id="@+id/etUsername"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:hint="Email address"
+                android:inputType="textEmailAddress"
+                android:padding="14dp"
+                android:background="@drawable/ia_input"
+                android:textColor="@color/ia_text_primary"
+                android:textColorHint="@color/ia_text_secondary"
+                android:layout_marginBottom="12dp" />
+
+            <EditText
+                android:id="@+id/etLoginPassword"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:hint="Password"
+                android:inputType="textPassword"
+                android:padding="14dp"
+                android:background="@drawable/ia_input"
+                android:textColor="@color/ia_text_primary"
+                android:textColorHint="@color/ia_text_secondary"
+                android:layout_marginBottom="18dp" />
+
+            <Button
+                android:id="@+id/btnLogin"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:text="Login"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="@color/ia_text_white"
+                android:background="@drawable/ia_button_primary"
+                android:layout_marginBottom="12dp" />
+
+            <Button
+                android:id="@+id/btnRegister"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:text="Create New Account"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="@color/ia_primary"
+                android:backgroundTint="@color/ia_primary_light"
+                android:layout_marginBottom="20dp" />
+
+            <Button
+                android:id="@+id/btnAdminLogin"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginTop="10dp"
+                android:text="ADMIN LOGIN"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#475569" />
+
+        </LinearLayout>
+
+        <!-- ================= DASHBOARD ================= -->
+
+        <LinearLayout
+            android:id="@+id/sectionDashboard"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <TextView
+                android:id="@+id/tvWelcome"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Welcome!"
+                android:textSize="26sp"
+                android:textStyle="bold"
+                android:textColor="@color/ia_text_primary"
+                android:layout_marginBottom="6dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Practice smarter. Improve faster."
+                android:textSize="15sp"
+                android:textColor="@color/ia_text_secondary"
+                android:layout_marginBottom="18dp" />
+
+            <!-- ================= PROFILE SUMMARY ================= -->
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="18dp"
+                android:background="@drawable/ia_card"
+                android:elevation="3dp"
+                android:layout_marginBottom="16dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Your Interview Journey"
+                    android:textSize="19sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/ia_text_primary" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Build confidence through regular interview practice."
+                    android:textSize="14sp"
+                    android:textColor="@color/ia_text_secondary"
+                    android:layout_marginTop="6dp"
+                    android:layout_marginBottom="12dp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Practice areas available"
+                    android:textSize="13sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/ia_primary" />
+
+            </LinearLayout>
+
+            <!-- ================= HR INTERVIEW ================= -->
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="18dp"
+                android:background="@drawable/ia_card"
+                android:elevation="3dp"
+                android:layout_marginBottom="14dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="🎤  HR Interview"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/ia_text_primary" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Practice common HR and behavioral interview questions."
+                    android:textSize="14sp"
+                    android:textColor="@color/ia_text_secondary"
+                    android:layout_marginTop="6dp"
+                    android:layout_marginBottom="14dp" />
+
+                <Button
+                    android:id="@+id/btnStartHR"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:text="Start HR Interview"
+                    android:textColor="@color/ia_text_white"
+                    android:background="@drawable/ia_button_primary" />
+
+            </LinearLayout>
+
+            <!-- ================= TECHNICAL INTERVIEW ================= -->
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="18dp"
+                android:background="@drawable/ia_card"
+                android:elevation="3dp"
+                android:layout_marginBottom="14dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="💻  Technical Interview"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/ia_text_primary" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Test your technical knowledge with skill-based questions."
+                    android:textSize="14sp"
+                    android:textColor="@color/ia_text_secondary"
+                    android:layout_marginTop="6dp"
+                    android:layout_marginBottom="14dp" />
+
+                <Button
+                    android:id="@+id/btnStartTech"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:text="Start Technical Interview"
+                    android:textColor="@color/ia_text_white"
+                    android:background="@drawable/ia_button_primary" />
+
+            </LinearLayout>
+
+            <!-- ================= APTITUDE ================= -->
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="18dp"
+                android:background="@drawable/ia_card"
+                android:elevation="3dp"
+                android:layout_marginBottom="14dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="🧠  Aptitude Practice"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/ia_text_primary" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Practice quantitative, logical, verbal and data interpretation questions."
+                    android:textSize="14sp"
+                    android:textColor="@color/ia_text_secondary"
+                    android:layout_marginTop="6dp"
+                    android:layout_marginBottom="12dp" />
+
+                <Button
+                    android:id="@+id/btnStartAptitude"
+                    android:layout_width="match_parent"
+                    android:layout_height="52dp"
+                    android:text="Start Aptitude"
+                    android:textSize="15sp"
+                    android:textColor="@color/ia_text_white"
+                    android:background="@drawable/ia_button_primary" />
+
+            </LinearLayout>
+
+            <!-- ================= COMMUNICATION ================= -->
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="18dp"
+                android:background="@drawable/ia_card"
+                android:elevation="3dp"
+                android:layout_marginBottom="14dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="🗣  Communication Practice"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/ia_text_primary" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Improve communication, answer structure and speaking confidence through practical interview situations."
+                    android:textSize="14sp"
+                    android:textColor="@color/ia_text_secondary"
+                    android:layout_marginTop="6dp"
+                    android:layout_marginBottom="12dp" />
+
+                <Button
+                    android:id="@+id/btnStartCommunication"
+                    android:layout_width="match_parent"
+                    android:layout_height="52dp"
+                    android:text="Start Communication Practice"
+                    android:textSize="15sp"
+                    android:textColor="@color/ia_text_white"
+                    android:background="@drawable/ia_button_primary" />
+
+            </LinearLayout>
+
+            <!-- ================= RESUME ANALYZER ================= -->
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="18dp"
+                android:background="@drawable/ia_card"
+                android:elevation="3dp"
+                android:layout_marginBottom="14dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="📄  Resume Analyzer"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/ia_text_primary" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Analyze your resume and receive suggestions for improvement and ATS-friendly structure."
+                    android:textSize="14sp"
+                    android:textColor="@color/ia_text_secondary"
+                    android:layout_marginTop="6dp"
+                    android:layout_marginBottom="12dp" />
+
+                <Button
+                    android:id="@+id/btnResumeAnalyzer"
+                    android:layout_width="match_parent"
+                    android:layout_height="52dp"
+                    android:text="Analyze Resume"
+                    android:textSize="15sp"
+                    android:textColor="@color/ia_text_white"
+                    android:background="@drawable/ia_button_primary" />
+
+            </LinearLayout>
+
+            <!-- ================= BODY LANGUAGE ================= -->
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="18dp"
+                android:background="@drawable/ia_card"
+                android:elevation="3dp"
+                android:layout_marginBottom="14dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="👁  Body Language Analyzer"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/ia_text_primary" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Review interview behavior such as eye contact, posture and visible confidence indicators."
+                    android:textSize="14sp"
+                    android:textColor="@color/ia_text_secondary"
+                    android:layout_marginTop="6dp"
+                    android:layout_marginBottom="12dp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="DEMO / RULE-BASED ANALYSIS"
+                    android:textSize="12sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/ia_warning"
+                    android:layout_marginBottom="10dp" />
+
+                <Button
+                    android:id="@+id/btnBodyLanguageAnalyzer"
+                    android:layout_width="match_parent"
+                    android:layout_height="52dp"
+                    android:text="Analyze Body Language"
+                    android:textSize="15sp"
+                    android:textColor="@color/ia_text_white"
+                    android:background="@drawable/ia_button_primary" />
+
+            </LinearLayout>
+
+            <!-- ================= PROFESSIONAL PROGRESS ================= -->
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="18dp"
+                android:background="@drawable/ia_card"
+                android:elevation="3dp"
+                android:layout_marginBottom="14dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Progress &amp; Performance"
+                            android:textSize="20sp"
+                            android:textStyle="bold"
+                            android:textColor="@color/ia_text_primary" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Your personal interview performance dashboard"
+                            android:textSize="13sp"
+                            android:textColor="@color/ia_text_secondary"
+                            android:layout_marginTop="4dp" />
+
+                    </LinearLayout>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="TRACK"
+                        android:textSize="11sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/ia_primary"
+                        android:background="@color/ia_primary_light"
+                        android:paddingLeft="10dp"
+                        android:paddingRight="10dp"
+                        android:paddingTop="6dp"
+                        android:paddingBottom="6dp" />
+
+                </LinearLayout>
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:background="@color/ia_border"
+                    android:layout_marginTop="14dp"
+                    android:layout_marginBottom="14dp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Track your overall performance, interview attempts, strengths and areas that need improvement."
+                    android:textSize="14sp"
+                    android:textColor="@color/ia_text_secondary"
+                    android:lineSpacingExtra="2dp"
+                    android:layout_marginBottom="14dp" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:weightSum="3"
+                    android:layout_marginBottom="14dp">
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical"
+                        android:gravity="center"
+                        android:padding="10dp">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="5"
+                            android:textSize="20sp"
+                            android:textStyle="bold"
+                            android:textColor="@color/ia_primary" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Practice Areas"
+                            android:textSize="11sp"
+                            android:textColor="@color/ia_text_secondary"
+                            android:gravity="center" />
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical"
+                        android:gravity="center"
+                        android:padding="10dp">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="40s"
+                            android:textSize="20sp"
+                            android:textStyle="bold"
+                            android:textColor="@color/ia_primary" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Timed Practice"
+                            android:textSize="11sp"
+                            android:textColor="@color/ia_text_secondary"
+                            android:gravity="center" />
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical"
+                        android:gravity="center"
+                        android:padding="10dp">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="AI"
+                            android:textSize="20sp"
+                            android:textStyle="bold"
+                            android:textColor="@color/ia_primary" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Feedback"
+                            android:textSize="11sp"
+                            android:textColor="@color/ia_text_secondary"
+                            android:gravity="center" />
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+                <Button
+                    android:id="@+id/btnViewProgress"
+                    android:layout_width="match_parent"
+                    android:layout_height="52dp"
+                    android:text="View My Progress"
+                    android:textSize="15sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/ia_text_white"
+                    android:background="@drawable/ia_button_primary" />
+
+            </LinearLayout>
+
+            <!-- ================= HISTORY ================= -->
+
+            <Button
+                android:id="@+id/btnViewHistory"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:text="📋  View Interview History"
+                android:textSize="15sp"
+                android:textColor="@color/ia_primary"
+                android:backgroundTint="@color/ia_primary_light"
+                android:layout_marginBottom="20dp" />
+
+            <!-- ================= LOGOUT ================= -->
+
+            <Button
+                android:id="@+id/btnLogout"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginTop="8dp"
+                android:layout_marginBottom="16dp"
+                android:text="Logout"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:textAllCaps="false"
+                android:textColor="@color/ia_text_white"
+                android:background="@drawable/ia_button_primary" />
+
+        </LinearLayout>
+
+        <!-- ================= VIDEO INTERVIEW ================= -->
+
+        <LinearLayout
+            android:id="@+id/videoInterviewSection"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <TextView
+                android:id="@+id/tvVideoInterviewTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Video Interview"
+                android:textSize="25sp"
+                android:textStyle="bold"
+                android:textColor="@color/ia_text_primary"
+                android:layout_marginBottom="8dp" />
+
+            <TextView
+                android:id="@+id/tvInterviewBadge"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="QUESTION 1"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:textColor="@color/ia_primary"
+                android:background="@color/ia_primary_light"
+                android:paddingLeft="12dp"
+                android:paddingRight="12dp"
+                android:paddingTop="6dp"
+                android:paddingBottom="6dp"
+                android:layout_marginBottom="12dp" />
+
+            <TextView
+                android:id="@+id/tvVideoQuestion"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Interview question"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="@color/ia_text_primary"
+                android:layout_marginBottom="10dp" />
+
+            <TextView
+                android:id="@+id/tvQuestion"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text=""
+                android:textSize="16sp"
+                android:textColor="@color/ia_text_primary"
+                android:layout_marginBottom="16dp" />
+
+            <TextureView
+                android:id="@+id/cameraPreview"
+                android:layout_width="match_parent"
+                android:layout_height="260dp"
+                android:layout_marginBottom="14dp" />
+
+            <TextView
+                android:id="@+id/tvQuestionTimer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Time: 40 seconds"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="@color/ia_primary"
+                android:gravity="center"
+                android:layout_marginBottom="10dp" />
+
+            <TextView
+                android:id="@+id/tvRecordingStatus"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Ready to record"
+                android:textSize="14sp"
+                android:textColor="@color/ia_text_secondary"
+                android:gravity="center"
+                android:layout_marginBottom="16dp" />
+
+            <Button
+                android:id="@+id/btnStartRecording"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:text="Start Recording"
+                android:textColor="@color/ia_text_white"
+                android:background="@drawable/ia_button_primary"
+                android:layout_marginBottom="10dp" />
+
+            <Button
+                android:id="@+id/btnStopRecording"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:text="Stop Recording"
+                android:textColor="@color/ia_text_white"
+                android:backgroundTint="@color/ia_error"
+                android:layout_marginBottom="10dp" />
+
+            <Button
+                android:id="@+id/btnNextQuestion"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:text="Next Question"
+                android:textColor="@color/ia_primary"
+                android:backgroundTint="@color/ia_primary_light"
+                android:layout_marginBottom="20dp" />
+
+        </LinearLayout>
+
+        <!-- ================= RESULT ================= -->
+
+        <LinearLayout
+            android:id="@+id/sectionResult"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone"
+            android:gravity="center_horizontal">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Interview Complete"
+                android:textSize="26sp"
+                android:textStyle="bold"
+                android:textColor="@color/ia_text_primary"
+                android:layout_marginBottom="20dp" />
+
+            <TextView
+                android:id="@+id/tvScore"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Score: 0%"
+                android:textSize="32sp"
+                android:textStyle="bold"
+                android:textColor="@color/ia_primary"
+                android:gravity="center"
+                android:layout_marginBottom="20dp" />
+
+            <TextView
+                android:id="@+id/tvFeedback"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Your feedback will appear here."
+                android:textSize="16sp"
+                android:textColor="@color/ia_text_primary"
+                android:background="@drawable/ia_card"
+                android:padding="18dp"
+                android:layout_marginBottom="20dp" />
+
+            <Button
+                android:id="@+id/btnBackToDashboard"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:text="Back to Dashboard"
+                android:textColor="@color/ia_text_white"
+                android:background="@drawable/ia_button_primary" />
+
+        </LinearLayout>
+
+        <!-- ================= HISTORY ================= -->
+
+        <LinearLayout
+            android:id="@+id/sectionHistory"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Interview History"
+                android:textSize="26sp"
+                android:textStyle="bold"
+                android:textColor="@color/ia_text_primary"
+                android:layout_marginBottom="16dp" />
+
+            <TextView
+                android:id="@+id/tvHistoryData"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="No interview history available."
+                android:textSize="15sp"
+                android:textColor="@color/ia_text_primary"
+                android:background="@drawable/ia_card"
+                android:padding="18dp"
+                android:layout_marginBottom="20dp" />
+
+            <Button
+                android:id="@+id/btnHistoryBack"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:text="Back to Dashboard"
+                android:textColor="@color/ia_text_white"
+                android:background="@drawable/ia_button_primary" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>

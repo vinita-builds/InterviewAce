@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.InterviewAce" parent="Theme.AppCompat.Light.NoActionBar">
+
+        <!-- App font -->
+        <item name="android:fontFamily">sans</item>
+
+        <!-- InterviewAce colors -->
+        <item name="android:colorAccent">@color/ia_primary</item>
+
+        <!-- Status and navigation bars -->
+        <item name="android:statusBarColor">@color/ia_primary_dark</item>
+        <item name="android:navigationBarColor">@color/ia_text_primary</item>
+
+        <!-- Window background -->
+        <item name="android:windowBackground">@color/ia_background</item>
+
+        <!-- Light status bar icons -->
+        <item name="android:windowLightStatusBar">false</item>
+
+    </style>
+
+</resources>
